@@ -29,8 +29,16 @@ Step 2: Build the Docker ImageBuild the image from the Dockerfile to ensure the 
 Comamnds used:
 docker build -t linux-ops .
 
-#ran the image for testing
-docker run -it linux-ops
+# Tested the image
+docker run -it my-linux-ops:latest
+
+Step 3: Pushed to Docker Hub
+
+# Tagged the image 
+docker tag linux-ops heramb04/linux-ops:latest
+
+# Pushed the image
+docker push heramb04/linux-ops:latest
 
 Step 3: Commit and Push to GitHub
 Staged the files, commited them, and pushed them to the remote repository.
